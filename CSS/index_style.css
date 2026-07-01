@@ -69,6 +69,7 @@ div{
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
+    align-items: center;
     gap: 20px;
 }
 div>a:link, div>a:visited {
